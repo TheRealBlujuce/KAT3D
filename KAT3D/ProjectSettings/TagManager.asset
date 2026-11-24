@@ -12,6 +12,9 @@ TagManager:
   - Water
   - UI
   - Targetable
+  - Player
+  - PlayerHurtbox
+  - EnemyHitbox
   - 
   - 
   - 
@@ -31,12 +34,9 @@ TagManager:
   - 
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Interactable
+  - NotAIUsable
+  - Obstacle
   m_SortingLayers:
   - name: Default
     uniqueID: 0

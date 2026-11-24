@@ -55,6 +55,18 @@ sysinfo.txt
 *.unityweb
 
 # ==========================================
+# Unity - Baked Lighting Data
+# ==========================================
+[Aa]ssets/**/LightingData.asset
+[Aa]ssets/**/LightingData.asset.meta
+[Aa]ssets/**/Lightmap-*
+[Aa]ssets/**/ReflectionProbe-*
+
+# Unity - Adaptive Probe Volume Baked Data
+[Aa]ssets/**/*Baking Set*.bytes
+[Aa]ssets/**/*Baking Set*.bytes.meta
+
+# ==========================================
 # Unity - Addressables
 # ==========================================
 /[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
@@ -63,6 +75,10 @@ sysinfo.txt
 # Unity - Test Results
 # ==========================================
 [Tt]est[Rr]esults/
+
+# Adaptive Probe Volume baked lighting
+[Aa]ssets/**/*Baking Set*.bytes
+[Aa]ssets/**/*Baking Set*.bytes.meta
 
 # ==========================================
 # Operating System Files
