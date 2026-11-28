@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: a04fe24c18328a24985d846c14f6df20
+guid: f143605b9b1b0734295a12bbe2b9dd52
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
   externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NonMetalic
+    second: {fileID: 2100000, guid: 0fc8d1bbb316e914dbd3ed68c0024ca7, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule

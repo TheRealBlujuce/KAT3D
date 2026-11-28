@@ -387,5 +387,5 @@ MonoBehaviour:
     - hasProbeVolume: 1
       bakeScene: 1
       bounds:
-        m_Center: {x: 378, y: 0, z: 378}
-        m_Extent: {x: 756, y: 378, z: 756}
+        m_Center: {x: 945, y: 0, z: 945}
+        m_Extent: {x: 1323, y: 378, z: 1323}
